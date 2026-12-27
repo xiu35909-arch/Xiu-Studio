@@ -1,0 +1,71 @@
+{
+  "format": "xiu-studio/1",
+  "project": {
+    "id": "xiu-example-letter",
+    "name": "寄往夏天的信",
+    "type": "film",
+    "ratio": "16:9",
+    "script": "女孩在海边小镇的旧书店发现一封没有寄出的信。她沿着信里的路线寻找收信人，最后来到灯塔下。用三幕讲述一次与过去的告别。",
+    "count": 6,
+    "seconds": 3,
+    "tone": "honey",
+    "by": "小貅",
+    "credit": true,
+    "shots": [
+      {
+        "scene": "town",
+        "caption": "寄往夏天的信",
+        "prompt": "寄往夏天的信",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "title"
+      },
+      {
+        "scene": "town",
+        "caption": "旧书里掉出一封信，邮票还没贴。",
+        "prompt": "旧书里掉出一封信，邮票还没贴。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "sail",
+        "caption": "信里只画了一条去海边的路。",
+        "prompt": "信里只画了一条去海边的路。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "beacon",
+        "caption": "沿着那条路，她又见到了白灯塔。",
+        "prompt": "沿着那条路，她又见到了白灯塔。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "dusk",
+        "caption": "落款，是十年前的自己。",
+        "prompt": "落款，是十年前的自己。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "night",
+        "caption": "她在背面写下，我过得很好。",
+        "prompt": "她在背面写下，我过得很好。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      }
+    ]
+  }
+}

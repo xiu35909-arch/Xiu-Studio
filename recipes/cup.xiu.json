@@ -1,0 +1,71 @@
+{
+  "format": "xiu-studio/1",
+  "project": {
+    "id": "xiu-example-cup",
+    "name": "带杯出发",
+    "type": "ad",
+    "ratio": "9:16",
+    "script": "帮我做一条30秒的保温杯广告，主打单手开盖、倒置防漏、通勤方便。",
+    "count": 6,
+    "seconds": 5,
+    "tone": "clear",
+    "by": "小貅",
+    "credit": true,
+    "shots": [
+      {
+        "scene": "train",
+        "caption": "出发之前，带上什么？",
+        "prompt": "保温杯 · 海岸列车，出发之前，带上什么？，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "pack",
+        "caption": "保温杯",
+        "prompt": "保温杯 · 产品亮相，保温杯，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "pan",
+        "text": "subtitle"
+      },
+      {
+        "scene": "detail",
+        "caption": "单手开盖",
+        "prompt": "保温杯 · 结构微距，单手开盖，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "flip",
+        "caption": "倒置防漏",
+        "prompt": "保温杯 · 翻转展示，倒置防漏，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "carry",
+        "caption": "通勤方便",
+        "prompt": "保温杯 · 随行特写，通勤方便，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "pan",
+        "text": "subtitle"
+      },
+      {
+        "scene": "pack",
+        "caption": "带上保温杯，即刻出发",
+        "prompt": "保温杯 · 产品亮相，带上保温杯，即刻出发，保持产品外形与材质一致",
+        "picture": "",
+        "seconds": 5,
+        "motion": "push",
+        "text": "subtitle"
+      }
+    ]
+  }
+}

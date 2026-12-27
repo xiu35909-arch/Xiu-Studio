@@ -1,0 +1,13 @@
+services:
+  studio:
+    build:
+      target: full
+    ports:
+      - "127.0.0.1:8979:8979"
+    volumes:
+      - production:/opt/services
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8859/desk/catalogue',timeout=5)"]
+      start_period: 15m
+volumes:
+  production:

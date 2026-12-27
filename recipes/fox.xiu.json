@@ -1,0 +1,71 @@
+{
+  "format": "xiu-studio/1",
+  "project": {
+    "id": "xiu-example-fox",
+    "name": "星邮局的第七封信",
+    "type": "comic",
+    "ratio": "9:16",
+    "script": "夜班邮差每天为星星派送信件。这一晚，云端邮局收到了一封来自明天的退信。主角是一只穿橙色斗篷的小狐狸，每集结尾保留一个线索。",
+    "count": 6,
+    "seconds": 3,
+    "tone": "clear",
+    "by": "小貅",
+    "credit": true,
+    "shots": [
+      {
+        "scene": "night",
+        "caption": "星邮局的第七封信",
+        "prompt": "星邮局的第七封信",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "title"
+      },
+      {
+        "scene": "fox",
+        "caption": "小狐狸送走了今晚最后一颗星。",
+        "prompt": "小狐狸送走了今晚最后一颗星。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "town",
+        "caption": "山城的窗户，一扇一扇熄灭。",
+        "prompt": "山城的窗户，一扇一扇熄灭。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "fox",
+        "caption": "邮袋里，忽然多了一封退信。",
+        "prompt": "邮袋里，忽然多了一封退信。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "train",
+        "caption": "邮戳上的日期，是明天。",
+        "prompt": "邮戳上的日期，是明天。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "fox",
+        "caption": "收信人，怎么会是我？",
+        "prompt": "收信人，怎么会是我？",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      }
+    ]
+  }
+}

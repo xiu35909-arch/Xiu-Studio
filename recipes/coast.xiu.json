@@ -1,0 +1,71 @@
+{
+  "format": "xiu-studio/1",
+  "project": {
+    "id": "xiu-example-coast",
+    "name": "海岸小镇一日",
+    "type": "trip",
+    "ratio": "16:9",
+    "script": "清晨乘列车到达海边。沿着山城的屋顶寻找早餐。下午去白色灯塔看海风吹帆。日落时沿沙滩散步。月光下回到车站。",
+    "count": 6,
+    "seconds": 3,
+    "tone": "clear",
+    "by": "小貅",
+    "credit": true,
+    "shots": [
+      {
+        "scene": "train",
+        "caption": "海岸小镇一日",
+        "prompt": "海岸小镇一日",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "title"
+      },
+      {
+        "scene": "town",
+        "caption": "第一站，去老街吃一碗热面。",
+        "prompt": "第一站，去老街吃一碗热面。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "beacon",
+        "caption": "顺着花坡，爬到白色灯塔下。",
+        "prompt": "顺着花坡，爬到白色灯塔下。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "sail",
+        "caption": "下午，在港口数一数船帆。",
+        "prompt": "下午，在港口数一数船帆。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "dusk",
+        "caption": "晚霞亮起，沿着沙滩慢慢走。",
+        "prompt": "晚霞亮起，沿着沙滩慢慢走。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      },
+      {
+        "scene": "night",
+        "caption": "搭上末班车，把海风带回家。",
+        "prompt": "搭上末班车，把海风带回家。",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "subtitle"
+      }
+    ]
+  }
+}

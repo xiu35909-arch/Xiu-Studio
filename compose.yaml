@@ -1,0 +1,18 @@
+services:
+  studio:
+    build:
+      context: .
+      target: editor
+    init: true
+    ports:
+      - "127.0.0.1:8859:8859"
+    volumes:
+      - desk:/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "from urllib.request import urlopen; urlopen('http://127.0.0.1:8859/desk/status',timeout=3)"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 15s
+volumes:
+  desk:

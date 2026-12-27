@@ -1,0 +1,26 @@
+{
+  "format": "xiu-studio/1",
+  "project": {
+    "id": "xiu-example-fragrance",
+    "name": "落日余香",
+    "type": "poster",
+    "ratio": "3:4",
+    "script": "为一款海盐香氛做一组海报。暖色瓶身配礁石与海浪，第一张突出轮廓，第二张聚焦瓶盖的质感，第三张留出短标题的位置。",
+    "count": 1,
+    "seconds": 3,
+    "tone": "pink",
+    "by": "小貅",
+    "credit": true,
+    "shots": [
+      {
+        "scene": "studio",
+        "caption": "落日余香",
+        "prompt": "落日余香",
+        "picture": "",
+        "seconds": 3,
+        "motion": "push",
+        "text": "title"
+      }
+    ]
+  }
+}
